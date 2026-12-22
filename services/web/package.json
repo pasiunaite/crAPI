@@ -4,12 +4,12 @@
   "proxy": "https://crapi.allvapps.com",
   "private": true,
   "dependencies": {
-    "@ant-design/cssinjs": "^1.21.1",
-    "@ant-design/icons": "^4.8.3",
-    "@ant-design/pro-components": "^2.7.15",
+    "@ant-design/cssinjs": "^2.1.2",
+    "@ant-design/icons": "^6.3.4",
+    "@ant-design/pro-components": "^3.0.0",
     "@rcb-plugins/markdown-renderer": "^0.3.1",
     "@reduxjs/toolkit": "^2.2.7",
-    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/jest-dom": "^6.7.0",
     "@testing-library/react": "^13.4.0",
     "@testing-library/user-event": "^13.5.0",
     "@types/node": "^16.18.106",
@@ -18,7 +18,7 @@
     "@types/react-linkify": "^1.0.4",
     "@types/superagent": "^8.1.9",
     "ant-design": "^1.0.0",
-    "antd": "^5.20.3",
+    "antd": "^6.0.0",
     "buffer": "^6.0.3",
     "crypto-js": "^4.2.0",
     "jsonwebtoken": "^9.0.2",
@@ -79,6 +79,10 @@
     "copy-webpack-plugin": "^6.3.2",
     "eslint-config-react-app": "^7.0.1",
     "prettier": "^3.3.3"
+  },
+  "overrides": {
+    "nth-check@<2.0.1": "2.0.1",
+    "path-to-regexp@<1.0.0": "1.0.0"
   },
   "browser": {
     "crypto": false
