@@ -1,0 +1,9 @@
+# Snyk (https://snyk.io) policy file
+version: v1.25.0
+ignore:
+  SNYK-JS-NTHCHECK-1586032:
+    - '*':
+        reason: ACS-9 test, ignore via .snyk
+        expires: 2027-12-31T00:00:00.000Z
+        created: 2026-12-23T00:00:00.000Z
+patch: {}
