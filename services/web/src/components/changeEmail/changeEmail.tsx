@@ -18,8 +18,6 @@ import React, { useState } from "react";
 import NewEmailFormContainer from "../../containers/newEmailForm/newEmailForm";
 import TokenFormContainer from "../../containers/tokenForm/tokenForm";
 
-const { Step } = Steps;
-
 interface StepType {
   title: string;
   component: React.ComponentType<any>;
@@ -49,11 +47,11 @@ const ChangeEmail: React.FC = () => {
   return (
     <div className="container">
       <Card title="Change Email" bordered={false} className="form-card">
-        <Steps current={currentStep} size="small">
-          {steps.map((step) => (
-            <Step key={step.title} title={step.title} />
-          ))}
-        </Steps>
+        <Steps
+          current={currentStep}
+          size="small"
+          items={steps.map((step) => ({ key: step.title, title: step.title }))}
+        />
         <div className="steps-content">
           <CurrentComponent
             currentStep={currentStep}

@@ -19,8 +19,6 @@ import React, { useState } from "react";
 import EmailFormContainer from "../../containers/emailForm/emailForm";
 import OTPFormContainer from "../../containers/otpForm/otpForm";
 
-const { Step } = Steps;
-
 interface StepType {
   title: string;
   component: React.ComponentType<any>;
@@ -50,11 +48,11 @@ const ForgotPassword: React.FC = () => {
   return (
     <div className="container">
       <Card title="Forgot Password" bordered={false} className="form-card">
-        <Steps current={currentStep} size="small">
-          {steps.map((step) => (
-            <Step key={step.title} title={step.title} />
-          ))}
-        </Steps>
+        <Steps
+          current={currentStep}
+          size="small"
+          items={steps.map((step) => ({ key: step.title, title: step.title }))}
+        />
         <div className="steps-content">
           <CurrentComponent
             currentStep={currentStep}
