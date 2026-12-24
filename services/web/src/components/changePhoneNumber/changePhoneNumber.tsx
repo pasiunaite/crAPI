@@ -20,8 +20,6 @@ import React, { useState } from "react";
 import newPhoneNumberFormContainer from "../../containers/newPhoneNumberForm/newPhoneNumberForm";
 import otpPhoneChangeFormContainer from "../../containers/otpPhoneChangeForm/otpPhoneChangeForm";
 
-const { Step } = Steps;
-
 interface StepType {
   title: string;
   component: React.ComponentType<any>;
@@ -51,11 +49,11 @@ const ChangePhoneNumber: React.FC = () => {
   return (
     <div className="container">
       <Card title="Change Phone Number" bordered={false} className="form-card">
-        <Steps current={currentStep} size="small">
-          {steps.map((step) => (
-            <Step key={step.title} title={step.title} />
-          ))}
-        </Steps>
+        <Steps
+          current={currentStep}
+          size="small"
+          items={steps.map((step) => ({ key: step.title, title: step.title }))}
+        />
         <div className="steps-content">
           <CurrentComponent
             currentStep={currentStep}
